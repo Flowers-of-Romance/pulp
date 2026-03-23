@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+*.pyc
+dist/
+build/
+.pulp/
+pulp.db
+pulp.db-wal
+pulp.db-shm
+file/
